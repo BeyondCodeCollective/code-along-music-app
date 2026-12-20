@@ -61,6 +61,8 @@ Each episode starts where the last one ended. So the end tag of one episode is t
 | 4 | `ep4-final` | **End of Episode 4.** Finished app | Yes, crashes at launch |
 | 4 | `ep4-final-runs` | `ep4-final` plus a three-line fix so the app launches | Yes |
 
+Handy aliases: `ep1-end`, `ep2-start`, `ep2-end`, `ep3-start`, `ep3-end`, `ep4-start` and `ep4-end` point at the bold checkpoints above. There is no `ep1-start` tag, because Episode 1 starts from an empty Xcode project (see the Episode 1 tutorial).
+
 The step number is the number in the original folder name, such as `EP2-13`. It counts the clips the hosts recorded in that episode.
 
 "Builds" means `xcodebuild` finished without errors for the iOS Simulator. The two checkpoints that do not build are mid-lesson snapshots where the hosts had not finished typing. They are left as they were.
