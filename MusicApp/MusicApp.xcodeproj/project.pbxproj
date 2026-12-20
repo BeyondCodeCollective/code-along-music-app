@@ -24,9 +24,9 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		E644CBB92F9AF4BA00D8532A /* MusicApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; name = "MusicApp.app"; path = "/Users/student/Documents/BGC Code Along/EPISODE 2 PACKETS/MusicApp/MusicApp/build/Debug-iphoneos/MusicApp.app"; sourceTree = "<absolute>"; };
-		E644CBBA2F9AF4BA00D8532A /* MusicAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "MusicAppTests.xctest"; path = "/Users/student/Documents/BGC Code Along/EPISODE 2 PACKETS/MusicApp/MusicApp/build/Debug-iphoneos/MusicApp.app/PlugIns/MusicAppTests.xctest"; sourceTree = "<absolute>"; };
-		E644CBBB2F9AF4BA00D8532A /* MusicAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "MusicAppUITests.xctest"; path = "/Users/student/Documents/BGC Code Along/EPISODE 2 PACKETS/MusicApp/MusicApp/build/Debug-iphoneos/MusicAppUITests-Runner.app/PlugIns/MusicAppUITests.xctest"; sourceTree = "<absolute>"; };
+		E644CBEB2F9AFA0E00D8532A /* MusicApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; name = "MusicApp.app"; path = "/Users/student/Documents/BGC Code Along/EPISODE 2 PACKETS/MusicApp/MusicApp/build/Debug-iphoneos/MusicApp.app"; sourceTree = "<absolute>"; };
+		E644CBEC2F9AFA0E00D8532A /* MusicAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "MusicAppTests.xctest"; path = "/Users/student/Documents/BGC Code Along/EPISODE 2 PACKETS/MusicApp/MusicApp/build/Debug-iphoneos/MusicApp.app/PlugIns/MusicAppTests.xctest"; sourceTree = "<absolute>"; };
+		E644CBED2F9AFA0E00D8532A /* MusicAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "MusicAppUITests.xctest"; path = "/Users/student/Documents/BGC Code Along/EPISODE 2 PACKETS/MusicApp/MusicApp/build/Debug-iphoneos/MusicAppUITests-Runner.app/PlugIns/MusicAppUITests.xctest"; sourceTree = "<absolute>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -91,7 +91,7 @@
 			packageProductDependencies = (
 			);
 			productName = "MusicApp";
-			productReference = E644CBB92F9AF4BA00D8532A /* MusicApp.app */;
+			productReference = E644CBEB2F9AFA0E00D8532A /* MusicApp.app */;
 			productType = "com.apple.product-type.application";
 		};
 		E644CAAE2F95A7E100D8532A /* MusicAppTests */ = {
@@ -111,7 +111,7 @@
 			packageProductDependencies = (
 			);
 			productName = "MusicAppTests";
-			productReference = E644CBBA2F9AF4BA00D8532A /* MusicAppTests.xctest */;
+			productReference = E644CBEC2F9AFA0E00D8532A /* MusicAppTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
 		E644CAB82F95A7E100D8532A /* MusicAppUITests */ = {
@@ -131,7 +131,7 @@
 			packageProductDependencies = (
 			);
 			productName = "MusicAppUITests";
-			productReference = E644CBBB2F9AF4BA00D8532A /* MusicAppUITests.xctest */;
+			productReference = E644CBED2F9AFA0E00D8532A /* MusicAppUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
