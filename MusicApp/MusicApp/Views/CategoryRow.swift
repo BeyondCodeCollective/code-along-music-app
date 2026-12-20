@@ -5,6 +5,7 @@
 import SwiftUI
 
 struct CategoryRow: View {
+   // var playlist: PlaylistStruct
     
     var categoryName: String
     var items: [PlaylistSt]
