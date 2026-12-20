@@ -38,6 +38,8 @@ struct PlaylistDetail: View {
                         Text(playlist.name)
                             .font(.title)
                         
+                        FavoriteButton(isSet: $modelData.playlists[playlistIndex].isFavorite)
+                        
                     }
                     
                     HStack {
