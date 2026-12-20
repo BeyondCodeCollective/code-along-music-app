@@ -1,0 +1,318 @@
+[
+    {
+        "name": "Daniel's Top Tracks",
+        "creator": "Daniel",
+        "mood": "Good Vibes",
+        "id": 1001,
+        "isFeatured": true,
+        "isFavorite": true,
+        "playlistid": "pl.u-PzRpuLJkWVyd",
+        "description": "All my absolute fave tracks with the best vibes",
+        "imageName": "DanielPic",
+        "albumImage": "Playlist1"
+    },
+    
+    {
+        "name": "Destiney's Jams",
+        "creator": "Destiney",
+        "mood": "Good Vibes",
+        "id": 1002,
+        "isFeatured": true,
+        "isFavorite": true,
+        "playlistid": "pl.u-YvzyuPqx4bDJ",
+        "description": "A much better playlist than Daniel's",
+        "imageName": "DestineyPic",
+        "albumImage": "Playlist2"
+    },
+    
+    {
+        "name": "Daniel's Dance Party",
+        "creator": "Daniel",
+        "mood": "Dance Party",
+        "id": 1003,
+        "isFeatured": true,
+        "isFavorite": true,
+        "playlistid": "pl.u-RvdJT3Zx7ge2",
+        "description": "Play this to get the party started!",
+        "imageName": "DanielPic",
+        "albumImage": "Playlist3"
+    },
+    
+    {
+        "name": "Fam Roadtrip",
+        "creator": "Daniel",
+        "mood": "Roadtrip",
+        "id": 1004,
+        "isFeatured": true,
+        "isFavorite": true,
+        "playlistid": "pl.u-bVlgsy0Lez3Z",
+        "description": "The PERFECT roadtrip playlist",
+        "imageName": "DanielPic",
+        "albumImage": "Playlist4"
+    },
+    
+    {
+        "name": "Daniel's Vibe Coding",
+        "creator": "Daniel",
+        "mood": "Vibe Coding",
+        "id": 1005,
+        "isFeatured": true,
+        "isFavorite": true,
+        "playlistid": "pl.u-vgEBtz41DB8L",
+        "description": "Best played when you need to focus on your code",
+        "imageName": "DanielPic",
+        "albumImage": "Playlist5"
+    },
+    
+    {
+        "name": "Algorithm Approved (Hype)",
+        "creator": "Daniel",
+        "mood": "Dance Party",
+        "id": 1006,
+        "isFeatured": true,
+        "isFavorite": true,
+        "playlistid": "pl.u-PMeDtLJkWVyd",
+        "description": "Okay... maybe this one is the best party playlist",
+        "imageName": "DanielPic",
+        "albumImage": "Playlist6"
+    },
+    
+    {
+        "name": "Chill Study",
+        "creator": "Daniel",
+        "mood": "Chill",
+        "id": 1007,
+        "isFeatured": true,
+        "isFavorite": true,
+        "playlistid": "pl.u-AWqmu2D7BLlr",
+        "description": "Study and chill vibes",
+        "imageName": "DanielPic",
+        "albumImage": "Playlist7"
+    },
+    
+    {
+        "name": "GRWM: Y2Ks",
+        "creator": "Destiney",
+        "mood": "Throwback",
+        "id": 1008,
+        "isFeatured": true,
+        "isFavorite": true,
+        "playlistid": "pl.u-vgEBtz41DB8L",
+        "description": "The ultimate throwback playlist",
+        "imageName": "DestineyPic",
+        "albumImage": "Playlist8"
+    },
+    
+    {
+        "name": "Touch Grass/ System Reset",
+        "creator": "Destiney",
+        "mood": "Good Vibes",
+        "id": 1009,
+        "isFeatured": true,
+        "isFavorite": true,
+        "playlistid": "pl.u-ZkEoF0ZzWPpj",
+        "description": "Play this when you need to reset and find better vibes",
+        "imageName": "DestineyPic",
+        "albumImage": "Playlist9"
+    },
+    
+    {
+        "name": "Main Character",
+        "creator": "Destiney",
+        "mood": "Dance Party",
+        "id": 1010,
+        "isFeatured": true,
+        "isFavorite": true,
+        "playlistid": "pl.u-PMp5uLJkWVyd",
+        "description": "I AM the main character <3",
+        "imageName": "DestineyPic",
+        "albumImage": "Playlist10"
+    },
+    
+    {
+        "name": "Digital Daydream",
+        "creator": "Destiney",
+        "mood": "Vibe Coding",
+        "id": 1011,
+        "isFeatured": true,
+        "isFavorite": true,
+        "playlistid": "pl.u-Zk1jT0ZzWPpj",
+        "description": "When I need to get in the zone and code",
+        "imageName": "DestineyPic",
+        "albumImage": "Playlist11"
+    },
+    
+    {
+        "name": "Morning Coffee",
+        "creator": "Destiney",
+        "mood": "Chill",
+        "id": 1012,
+        "isFeatured": true,
+        "isFavorite": true,
+        "playlistid": "pl.u-v9gYUz41DB8L",
+        "description": "I'm barely awake yet, but it's going to be a good day",
+        "imageName": "DestineyPic",
+        "albumImage": "Playlist12"
+    },
+    
+    {
+        "name": "Jalaiah's Dance Party",
+        "creator": "Jalaiah",
+        "mood": "Dance Party",
+        "id": 1013,
+        "isFeatured": true,
+        "isFavorite": true,
+        "playlistid": "pl.u-v95xhz41DB8L",
+        "description": "Let's get this party started!",
+        "imageName": "JalaiahPic",
+        "albumImage": "Playlist13"
+    },
+    
+    {
+        "name": "Good Vibes",
+        "creator": "Beyond Code Collective",
+        "mood": "Good Vibes",
+        "id": 1014,
+        "isFeatured": true,
+        "isFavorite": true,
+        "playlistid": "p.DV7rLqaidAOz187",
+        "description": "A good ole good vibes playlist",
+        "imageName": "BCCPic",
+        "albumImage": "Playlist14"
+    },
+    
+    {
+        "name": "Best Roadtrip Ever",
+        "creator": "Beyond Code Collective",
+        "mood": "Roadtrip",
+        "id": 1015,
+        "isFeatured": true,
+        "isFavorite": true,
+        "playlistid": "p.WmzV8Ebu6BvgeKN",
+        "description": "The literal best roadtrip playlist ever made",
+        "imageName": "BCCPic",
+        "albumImage": "Playlist15"
+    },
+    
+    {
+        "name": "Fernanda's Throwback List",
+        "creator": "Fernanda",
+        "mood": "Throwback",
+        "id": 1016,
+        "isFeatured": true,
+        "isFavorite": true,
+        "playlistid": "pl.u-APGGt2D7BLlr",
+        "description": "All my absoulte fave throwback songs",
+        "imageName": "FernandaPic",
+        "albumImage": "Playlist16"
+    },
+    
+    {
+        "name": "Relaxing Break",
+        "creator": "Beyond Code Collective",
+        "mood": "Chill",
+        "id": 1017,
+        "isFeatured": true,
+        "isFavorite": true,
+        "playlistid": "pl.u-gxblgdRubN0m71X",
+        "description": "We chillin' and we vibin'",
+        "imageName": "BCCPic",
+        "albumImage": "Playlist17"
+    },
+    
+    {
+        "name": "Mellow Jams",
+        "creator": "Beyond Code Collective",
+        "mood": "Chill",
+        "id": 1018,
+        "isFeatured": true,
+        "isFavorite": true,
+        "playlistid": "pl.u-jV890dkTDr1R8Kk",
+        "description": "Super cool, calm, and collected jams",
+        "imageName": "BCCPic",
+        "albumImage": "Playlist18"
+    },
+    
+    {
+        "name": "Vibing & Coding",
+        "creator": "Beyond Code Collective",
+        "mood": "Vibe Coding",
+        "id": 1019,
+        "isFeatured": true,
+        "isFavorite": true,
+        "playlistid": "pl.u-Zk1jT0ZzWPpj",
+        "description": "I live and breathe the code",
+        "imageName": "BCCPic",
+        "albumImage": "Playlist19"
+    },
+    
+    {
+        "name": "Coding & Vibing",
+        "creator": "Beyond Code Collective",
+        "mood": "Vibe Coding",
+        "id": 1020,
+        "isFeatured": true,
+        "isFavorite": true,
+        "playlistid": "pl.u-Zk1jT0ZzWPpj",
+        "description": "Play this when you're only seeing 1s and 0s",
+        "imageName": "BCCPic",
+        "albumImage": "Playlist20"
+    },
+    
+    {
+        "name": "Throwback Tracks",
+        "creator": "Beyond Code Collective",
+        "mood": "Throwback",
+        "id": 1021,
+        "isFeatured": true,
+        "isFavorite": true,
+        "playlistid": "pl.u-vgEBtz41DB8L",
+        "description": "The ULTIMATE throwback track",
+        "imageName": "BCCPic",
+        "albumImage": "Playlist21"
+    },
+    
+    {
+        "name": "Throwing it Back",
+        "creator": "Beyond Code Collective",
+        "mood": "Throwback",
+        "id": 1022,
+        "isFeatured": true,
+        "isFavorite": true,
+        "playlistid": "pl.u-vgEBtz41DB8L",
+        "description": "Throwing it all the way back to the best hits",
+        "imageName": "BCCPic",
+        "albumImage": "Playlist22"
+    },
+    
+    {
+        "name": "Cross Country Jams",
+        "creator": "Beyond Code Collective",
+        "mood": "Roadtrip",
+        "id": 1023,
+        "isFeatured": true,
+        "isFavorite": true,
+        "playlistid": "p.WmzV8Ebu6BvgeKN",
+        "description": "Miles to go and lots of songs to hear",
+        "imageName": "BCCPic",
+        "albumImage": "Playlist23"
+    },
+    
+    {
+        "name": "BFF Roadtrip",
+        "creator": "Beyond Code Collective",
+        "mood": "Roadtrip",
+        "id": 1024,
+        "isFeatured": true,
+        "isFavorite": true,
+        "playlistid": "p.WmzV8Ebu6BvgeKN",
+        "description": "For singing along with the bestie in the car",
+        "imageName": "BCCPic",
+        "albumImage": "Playlist24"
+    }
+    
+    
+]
+ 
+ 
+
