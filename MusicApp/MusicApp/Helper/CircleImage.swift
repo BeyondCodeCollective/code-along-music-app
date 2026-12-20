@@ -1,15 +1,11 @@
-//
-//  CircleImage.swift
-//
-
 import SwiftUI
 
-struct CircleImage: View{
+struct CircleImage: View {
     
     var image: Image
     
     var body: some View {
-        Image("DanielPic")
+        image
             .resizable()
             .frame(width: 250, height: 250, alignment: .center)
             .scaledToFit()
@@ -17,10 +13,12 @@ struct CircleImage: View{
             .overlay {
                 Circle().stroke(.black, lineWidth: 4)
                 .shadow(radius: 7)
-           }
+            }
+            
 
     }
 }
 
 #Preview {
-    CircleImage(image: Image("DanielPic"))}
+    CircleImage(image: Image("DanielPic"))
+}

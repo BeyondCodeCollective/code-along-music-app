@@ -17,6 +17,10 @@ struct PlaylistRow: View {
             
             Spacer()
             
+            if playlist.isFavorite{
+                Image(systemName: "star.fill")
+                    .foregroundStyle(.yellow)
+            }
 
         }
     }
