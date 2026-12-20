@@ -7,8 +7,16 @@ import SwiftUI
 struct PlaylistList: View {
     
     var body: some View {
-        List(playlistsArray) {playlist in
-            PlaylistRow(playlist: playlist)
+        NavigationStack {
+            List(playlistsArray) {playlist in
+                NavigationLink {
+                    PlaylistDetail(playlist: playlist)
+                }
+                label: {
+                    PlaylistRow(playlist: playlist)
+                }
+
+            }
         }
     }
 }
