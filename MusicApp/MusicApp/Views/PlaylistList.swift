@@ -6,7 +6,7 @@ import SwiftUI
 
 struct PlaylistList: View {
     
-
+    @Environment(ModelData.self) var modelData
     
     @State private var showFavoritesOnly = false
     
