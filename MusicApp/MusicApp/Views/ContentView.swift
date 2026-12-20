@@ -9,7 +9,7 @@ struct ContentView: View {
     var body: some View {
         VStack{
             
-            Image("DanielPlaylistGoodVibes")
+            Image("Playlist1")
                 .resizable()
                 .scaledToFit()
                 .frame(maxWidth: .infinity)

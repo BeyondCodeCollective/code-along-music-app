@@ -7,30 +7,30 @@
 	objects = {
 
 /* Begin PBXContainerItemProxy section */
-		E644CA1A2F9566B600D8532A /* PBXContainerItemProxy */ = {
+		E644CAB02F95A7E100D8532A /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = E644CA022F9566B300D8532A /* Project object */;
+			containerPortal = E644CA982F95A7DD00D8532A /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = E644CA092F9566B300D8532A;
+			remoteGlobalIDString = E644CA9F2F95A7DD00D8532A;
 			remoteInfo = "MusicApp";
 		};
-		E644CA242F9566B600D8532A /* PBXContainerItemProxy */ = {
+		E644CABA2F95A7E100D8532A /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = E644CA022F9566B300D8532A /* Project object */;
+			containerPortal = E644CA982F95A7DD00D8532A /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = E644CA092F9566B300D8532A;
+			remoteGlobalIDString = E644CA9F2F95A7DD00D8532A;
 			remoteInfo = "MusicApp";
 		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		E644CA0A2F9566B300D8532A /* MusicApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "MusicApp.app"; sourceTree = BUILT_PRODUCTS_DIR; };
-		E644CA192F9566B600D8532A /* MusicAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "MusicAppTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
-		E644CA232F9566B600D8532A /* MusicAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "MusicAppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		E644CAA02F95A7DD00D8532A /* MusicApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; name = "MusicApp.app"; path = "/Users/student/Documents/BGC Code Along/EPISODE 2 PACKETS/MusicApp/MusicApp/build/Debug-iphoneos/MusicApp.app"; sourceTree = "<absolute>"; };
+		E644CAAF2F95A7E100D8532A /* MusicAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "MusicAppTests.xctest"; path = "/Users/student/Documents/BGC Code Along/EPISODE 2 PACKETS/MusicApp/MusicApp/build/Debug-iphoneos/MusicApp.app/PlugIns/MusicAppTests.xctest"; sourceTree = "<absolute>"; };
+		E644CAB92F95A7E100D8532A /* MusicAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "MusicAppUITests.xctest"; path = "/Users/student/Documents/BGC Code Along/EPISODE 2 PACKETS/MusicApp/MusicApp/build/Debug-iphoneos/MusicAppUITests-Runner.app/PlugIns/MusicAppUITests.xctest"; sourceTree = "<absolute>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		E644CA0C2F9566B300D8532A /* MusicApp */ = {
+		E644CAA22F95A7DD00D8532A /* MusicApp */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = "MusicApp";
 			sourceTree = "<group>";
@@ -38,21 +38,21 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		E644CA072F9566B300D8532A /* Frameworks */ = {
+		E644CA9D2F95A7DD00D8532A /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		E644CA162F9566B600D8532A /* Frameworks */ = {
+		E644CAAC2F95A7E100D8532A /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		E644CA202F9566B600D8532A /* Frameworks */ = {
+		E644CAB62F95A7E100D8532A /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -62,149 +62,138 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		E644CA012F9566B300D8532A = {
+		E644CA972F95A7DD00D8532A = {
 			isa = PBXGroup;
 			children = (
-				E644CA0C2F9566B300D8532A /* MusicApp */,
-				E644CA0B2F9566B300D8532A /* Products */,
+				E644CAA22F95A7DD00D8532A /* MusicApp */,
 			);
-			sourceTree = "<group>";
-		};
-		E644CA0B2F9566B300D8532A /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				E644CA0A2F9566B300D8532A /* MusicApp.app */,
-				E644CA192F9566B600D8532A /* MusicAppTests.xctest */,
-				E644CA232F9566B600D8532A /* MusicAppUITests.xctest */,
-			);
-			name = Products;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		E644CA092F9566B300D8532A /* MusicApp */ = {
+		E644CA9F2F95A7DD00D8532A /* MusicApp */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = E644CA2D2F9566B600D8532A /* Build configuration list for PBXNativeTarget "MusicApp" */;
+			buildConfigurationList = E644CAC32F95A7E100D8532A /* Build configuration list for PBXNativeTarget "MusicApp" */;
 			buildPhases = (
-				E644CA062F9566B300D8532A /* Sources */,
-				E644CA072F9566B300D8532A /* Frameworks */,
-				E644CA082F9566B300D8532A /* Resources */,
+				E644CA9C2F95A7DD00D8532A /* Sources */,
+				E644CA9D2F95A7DD00D8532A /* Frameworks */,
+				E644CA9E2F95A7DD00D8532A /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				E644CA0C2F9566B300D8532A /* MusicApp */,
+				E644CAA22F95A7DD00D8532A /* MusicApp */,
 			);
 			name = "MusicApp";
 			packageProductDependencies = (
 			);
 			productName = "MusicApp";
-			productReference = E644CA0A2F9566B300D8532A /* MusicApp.app */;
+			productReference = E644CAA02F95A7DD00D8532A /* MusicApp.app */;
 			productType = "com.apple.product-type.application";
 		};
-		E644CA182F9566B600D8532A /* MusicAppTests */ = {
+		E644CAAE2F95A7E100D8532A /* MusicAppTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = E644CA302F9566B600D8532A /* Build configuration list for PBXNativeTarget "MusicAppTests" */;
+			buildConfigurationList = E644CAC62F95A7E100D8532A /* Build configuration list for PBXNativeTarget "MusicAppTests" */;
 			buildPhases = (
-				E644CA152F9566B600D8532A /* Sources */,
-				E644CA162F9566B600D8532A /* Frameworks */,
-				E644CA172F9566B600D8532A /* Resources */,
+				E644CAAB2F95A7E100D8532A /* Sources */,
+				E644CAAC2F95A7E100D8532A /* Frameworks */,
+				E644CAAD2F95A7E100D8532A /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				E644CA1B2F9566B600D8532A /* PBXTargetDependency */,
+				E644CAB12F95A7E100D8532A /* PBXTargetDependency */,
 			);
 			name = "MusicAppTests";
 			packageProductDependencies = (
 			);
 			productName = "MusicAppTests";
-			productReference = E644CA192F9566B600D8532A /* MusicAppTests.xctest */;
+			productReference = E644CAAF2F95A7E100D8532A /* MusicAppTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		E644CA222F9566B600D8532A /* MusicAppUITests */ = {
+		E644CAB82F95A7E100D8532A /* MusicAppUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = E644CA332F9566B600D8532A /* Build configuration list for PBXNativeTarget "MusicAppUITests" */;
+			buildConfigurationList = E644CAC92F95A7E100D8532A /* Build configuration list for PBXNativeTarget "MusicAppUITests" */;
 			buildPhases = (
-				E644CA1F2F9566B600D8532A /* Sources */,
-				E644CA202F9566B600D8532A /* Frameworks */,
-				E644CA212F9566B600D8532A /* Resources */,
+				E644CAB52F95A7E100D8532A /* Sources */,
+				E644CAB62F95A7E100D8532A /* Frameworks */,
+				E644CAB72F95A7E100D8532A /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				E644CA252F9566B600D8532A /* PBXTargetDependency */,
+				E644CABB2F95A7E100D8532A /* PBXTargetDependency */,
 			);
 			name = "MusicAppUITests";
 			packageProductDependencies = (
 			);
 			productName = "MusicAppUITests";
-			productReference = E644CA232F9566B600D8532A /* MusicAppUITests.xctest */;
+			productReference = E644CAB92F95A7E100D8532A /* MusicAppUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		E644CA022F9566B300D8532A /* Project object */ = {
+		E644CA982F95A7DD00D8532A /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 2630;
 				LastUpgradeCheck = 2630;
 				TargetAttributes = {
-					E644CA092F9566B300D8532A = {
+					E644CA9F2F95A7DD00D8532A = {
 						CreatedOnToolsVersion = 26.3;
 					};
-					E644CA182F9566B600D8532A = {
+					E644CAAE2F95A7E100D8532A = {
 						CreatedOnToolsVersion = 26.3;
-						TestTargetID = E644CA092F9566B300D8532A;
+						TestTargetID = E644CA9F2F95A7DD00D8532A;
 					};
-					E644CA222F9566B600D8532A = {
+					E644CAB82F95A7E100D8532A = {
 						CreatedOnToolsVersion = 26.3;
-						TestTargetID = E644CA092F9566B300D8532A;
+						TestTargetID = E644CA9F2F95A7DD00D8532A;
 					};
 				};
 			};
-			buildConfigurationList = E644CA052F9566B300D8532A /* Build configuration list for PBXProject "MusicApp" */;
+			buildConfigurationList = E644CA9B2F95A7DD00D8532A /* Build configuration list for PBXProject "MusicApp" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				en,
 				Base,
 			);
-			mainGroup = E644CA012F9566B300D8532A;
+			mainGroup = E644CA972F95A7DD00D8532A;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = E644CA0B2F9566B300D8532A /* Products */;
+			productRefGroup = E644CA972F95A7DD00D8532A;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				E644CA092F9566B300D8532A /* MusicApp */,
-				E644CA182F9566B600D8532A /* MusicAppTests */,
-				E644CA222F9566B600D8532A /* MusicAppUITests */,
+				E644CA9F2F95A7DD00D8532A /* MusicApp */,
+				E644CAAE2F95A7E100D8532A /* MusicAppTests */,
+				E644CAB82F95A7E100D8532A /* MusicAppUITests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		E644CA082F9566B300D8532A /* Resources */ = {
+		E644CA9E2F95A7DD00D8532A /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		E644CA172F9566B600D8532A /* Resources */ = {
+		E644CAAD2F95A7E100D8532A /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		E644CA212F9566B600D8532A /* Resources */ = {
+		E644CAB72F95A7E100D8532A /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -214,21 +203,21 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		E644CA062F9566B300D8532A /* Sources */ = {
+		E644CA9C2F95A7DD00D8532A /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		E644CA152F9566B600D8532A /* Sources */ = {
+		E644CAAB2F95A7E100D8532A /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		E644CA1F2F9566B600D8532A /* Sources */ = {
+		E644CAB52F95A7E100D8532A /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -238,20 +227,20 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		E644CA1B2F9566B600D8532A /* PBXTargetDependency */ = {
+		E644CAB12F95A7E100D8532A /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = E644CA092F9566B300D8532A /* MusicApp */;
-			targetProxy = E644CA1A2F9566B600D8532A /* PBXContainerItemProxy */;
+			target = E644CA9F2F95A7DD00D8532A /* MusicApp */;
+			targetProxy = E644CAB02F95A7E100D8532A /* PBXContainerItemProxy */;
 		};
-		E644CA252F9566B600D8532A /* PBXTargetDependency */ = {
+		E644CABB2F95A7E100D8532A /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = E644CA092F9566B300D8532A /* MusicApp */;
-			targetProxy = E644CA242F9566B600D8532A /* PBXContainerItemProxy */;
+			target = E644CA9F2F95A7DD00D8532A /* MusicApp */;
+			targetProxy = E644CABA2F95A7E100D8532A /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
-		E644CA2B2F9566B600D8532A /* Debug */ = {
+		E644CAC12F95A7E100D8532A /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -315,7 +304,7 @@
 			};
 			name = Debug;
 		};
-		E644CA2C2F9566B600D8532A /* Release */ = {
+		E644CAC22F95A7E100D8532A /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -372,7 +361,7 @@
 			};
 			name = Release;
 		};
-		E644CA2E2F9566B600D8532A /* Debug */ = {
+		E644CAC42F95A7E100D8532A /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -404,7 +393,7 @@
 			};
 			name = Debug;
 		};
-		E644CA2F2F9566B600D8532A /* Release */ = {
+		E644CAC52F95A7E100D8532A /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -436,7 +425,7 @@
 			};
 			name = Release;
 		};
-		E644CA312F9566B600D8532A /* Debug */ = {
+		E644CAC72F95A7E100D8532A /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
@@ -458,7 +447,7 @@
 			};
 			name = Debug;
 		};
-		E644CA322F9566B600D8532A /* Release */ = {
+		E644CAC82F95A7E100D8532A /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
@@ -480,7 +469,7 @@
 			};
 			name = Release;
 		};
-		E644CA342F9566B600D8532A /* Debug */ = {
+		E644CACA2F95A7E100D8532A /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
@@ -500,7 +489,7 @@
 			};
 			name = Debug;
 		};
-		E644CA352F9566B600D8532A /* Release */ = {
+		E644CACB2F95A7E100D8532A /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
@@ -523,43 +512,43 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		E644CA052F9566B300D8532A /* Build configuration list for PBXProject "MusicApp" */ = {
+		E644CA9B2F95A7DD00D8532A /* Build configuration list for PBXProject "MusicApp" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				E644CA2B2F9566B600D8532A /* Debug */,
-				E644CA2C2F9566B600D8532A /* Release */,
+				E644CAC12F95A7E100D8532A /* Debug */,
+				E644CAC22F95A7E100D8532A /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		E644CA2D2F9566B600D8532A /* Build configuration list for PBXNativeTarget "MusicApp" */ = {
+		E644CAC32F95A7E100D8532A /* Build configuration list for PBXNativeTarget "MusicApp" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				E644CA2E2F9566B600D8532A /* Debug */,
-				E644CA2F2F9566B600D8532A /* Release */,
+				E644CAC42F95A7E100D8532A /* Debug */,
+				E644CAC52F95A7E100D8532A /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		E644CA302F9566B600D8532A /* Build configuration list for PBXNativeTarget "MusicAppTests" */ = {
+		E644CAC62F95A7E100D8532A /* Build configuration list for PBXNativeTarget "MusicAppTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				E644CA312F9566B600D8532A /* Debug */,
-				E644CA322F9566B600D8532A /* Release */,
+				E644CAC72F95A7E100D8532A /* Debug */,
+				E644CAC82F95A7E100D8532A /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		E644CA332F9566B600D8532A /* Build configuration list for PBXNativeTarget "MusicAppUITests" */ = {
+		E644CAC92F95A7E100D8532A /* Build configuration list for PBXNativeTarget "MusicAppUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				E644CA342F9566B600D8532A /* Debug */,
-				E644CA352F9566B600D8532A /* Release */,
+				E644CACA2F95A7E100D8532A /* Debug */,
+				E644CACB2F95A7E100D8532A /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = E644CA022F9566B300D8532A /* Project object */;
+	rootObject = E644CA982F95A7DD00D8532A /* Project object */;
 }
