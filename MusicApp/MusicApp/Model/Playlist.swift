@@ -6,7 +6,7 @@ import Foundation
 import SwiftUI
 
 
-struct PlaylistSt: Hashable, Codable {
+struct PlaylistSt: Hashable, Codable, Identifiable {
     var id: Int
     var name: String
     var creator: String
