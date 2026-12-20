@@ -2,6 +2,7 @@
 //  ModelData.swift
 //
 
+
 import Foundation
 
 @Observable
@@ -10,6 +11,17 @@ class ModelData{
     
     init() {
         self.playlists = load("PlaylistData.JSON")
+    }
+    
+    var features: [PlaylistSt] {
+        playlists.filter { $0.isFeatured}
+    }
+    
+    var categories: [String: [PlaylistSt]] {
+        Dictionary(
+            grouping: playlists,
+            by: { $0.mood.rawValue }
+            )
     }
 }
 

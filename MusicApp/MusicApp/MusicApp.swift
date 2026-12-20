@@ -7,7 +7,7 @@
 import SwiftUI
 
 @main
-struct EP1Only: App {
+struct EP328: App {
     var body: some Scene {
         WindowGroup {
             ContentView()
