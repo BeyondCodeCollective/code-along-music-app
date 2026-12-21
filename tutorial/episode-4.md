@@ -2,6 +2,8 @@
 
 Episode 4 is the polish episode. Most of the code is already in place. The checkpoint folders for this episode have almost no code changes.
 
+> **Reminder:** if the app crashes at launch, add the three lines from [Episode 2, Step 8 (Fix: the video skips this)](episode-2.md#step-8-add-the-missing-modeldata-line).
+
 **Before you start.** Read the [main README](../README.md) first. It shows how to clone the repo and open the project in Xcode. The code in this tutorial comes straight from the repo, so your code should match it line for line.
 
 **How to use this page.** Each step has the code to add and a checkpoint. A checkpoint is a git tag. If your app does not match, run the checkpoint command and compare your files with the repo.

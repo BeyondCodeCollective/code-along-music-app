@@ -52,14 +52,14 @@ Each episode starts where the last one ended. So the end tag of one episode is t
 | 2 | `ep2-step15` | Same code as step 13 | Yes |
 | 2 | `ep2-step19` | Detail screen and navigation | Yes |
 | 2 | `ep2-step22` | Favorites filter, half done | **No** |
-| 2 | `ep2-step23` | Missing `modelData` line added | Yes, crashes at launch |
-| 2 | `ep2-step26` | **End of Episode 2.** Favorite button | Yes, crashes at launch |
+| 2 | `ep2-step23` | Missing `modelData` line added | Builds, crashes at launch. [Fix](#known-issues) |
+| 2 | `ep2-step26` | **End of Episode 2.** Favorite button | Builds, crashes at launch. [Fix](#known-issues) |
 | 3 | `ep3-step13` | Home screen and song list, half done | **No** |
-| 3 | `ep3-step28` | **End of Episode 3.** Categories and app icon | Yes, crashes at launch |
-| 4 | `ep4-step05` | Folder named BUG1. Same code as `ep3-step28` | Yes, crashes at launch |
-| 4 | `ep4-step06` | Folder named BUG2. Same code as `ep3-step28` | Yes, crashes at launch |
-| 4 | `ep4-final` | **End of Episode 4.** Finished app | Yes, crashes at launch |
-| 4 | `ep4-final-runs` | `ep4-final` plus a three-line fix so the app launches | Yes |
+| 3 | `ep3-step28` | **End of Episode 3.** Categories and app icon | Builds, crashes at launch. [Fix](#known-issues) |
+| 4 | `ep4-step05` | Folder named BUG1. Same code as `ep3-step28` | Builds, crashes at launch. [Fix](#known-issues) |
+| 4 | `ep4-step06` | Folder named BUG2. Same code as `ep3-step28` | Builds, crashes at launch. [Fix](#known-issues) |
+| 4 | `ep4-final` | **End of Episode 4.** Finished app | Builds, crashes at launch. [Fix](#known-issues) |
+| 4 | `ep4-final-runs` | `ep4-final` plus a three-line fix so the app launches | Yes, launches. Use this one if the app crashes |
 
 Handy aliases: `ep1-end`, `ep2-start`, `ep2-end`, `ep3-start`, `ep3-end`, `ep4-start` and `ep4-end` point at the bold checkpoints above. There is no `ep1-start` tag, because Episode 1 starts from an empty Xcode project (see the Episode 1 tutorial).
 
@@ -78,7 +78,11 @@ The tutorial has numbered steps, the exact code, and Simulator screenshots.
 
 ## Known issues
 
-- **The app crashes at launch from `ep2-step23` on.** `MusicApp.swift` never creates `ModelData` and passes it to `ContentView`. The crash says `No Observable object of type ModelData found`. Previews still work. The fix is three lines, saved as the last commit (`ep4-final-runs`):
+- **The app crashes at launch from `ep2-step23` on.** The video skips three lines in `MusicApp.swift`, so the app never creates `ModelData`. The crash says `No Observable object of type ModelData found`. Xcode Previews still work.
+
+  Crashing checkpoints: `ep2-step23`, `ep2-step26` (`ep2-end`), `ep3-step28` (`ep3-end`), `ep4-step05`, `ep4-step06`, `ep4-final`. Checkpoints before `ep2-step23` run fine, and `ep4-final-runs` already has the fix.
+
+  **The fix** goes in `MusicApp/MusicApp/MusicApp.swift`. Add the `@State` line inside the struct above `var body`, and `.environment(modelData)` under `ContentView()`:
 
   ```swift
   @State private var modelData = ModelData()
@@ -86,6 +90,8 @@ The tutorial has numbered steps, the exact code, and Simulator screenshots.
   ContentView()
       .environment(modelData)
   ```
+
+  Step by step: [Episode 2, Step 8](tutorial/episode-2.md#step-8-add-the-missing-modeldata-line). To see it in the repo, run `git diff ep4-final ep4-final-runs`.
 
 - **Two checkpoints do not build.** `ep2-step22` and `ep3-step13` are mid-lesson. The next checkpoint fixes each one.
 - **The signing team is blank.** The original files had a personal Apple developer team ID. It is removed. Pick your own team in Xcode if you run on a device.

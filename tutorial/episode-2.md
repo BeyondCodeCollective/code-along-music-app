@@ -525,23 +525,27 @@ Checkpoint: `git checkout ep2-step23`
 
 ![The Playlists screen with yellow stars and a Show Favorites button](images/ep2-step23.png)
 
-> **Important: the app crashes at launch from here on.** The course files never create `ModelData` in the app file. Xcode Previews work, but running the app stops with `No Observable object of type ModelData found`. The fix is three lines in `MusicApp.swift`. They are in the last commit of this repo, tag `ep4-final-runs`. The screenshots in this tutorial were taken with those three lines added. See the [main README](../README.md#known-issues).
-
-The fix:
-
-```swift
-@main
-struct EP328: App {
-    @State private var modelData = ModelData()
-
-    var body: some Scene {
-        WindowGroup {
-            ContentView()
-                .environment(modelData)
-        }
-    }
-}
-```
+> ### Fix: the video skips this
+>
+> **The app crashes when you run it from this step on.** The video never adds three lines to your app file, so Xcode Previews work but the Simulator stops with `No Observable object of type ModelData found`. Add the lines below now. Every later step, and Episodes 3 and 4, need them.
+>
+> Open **MusicApp.swift** (the file with `@main`, next to `ContentView.swift`). Add the `@State` line inside the struct, above `var body`, and add `.environment(modelData)` under `ContentView()`:
+>
+> ```swift
+> @main
+> struct EP328: App {
+>     @State private var modelData = ModelData()      // line 1: add this
+>
+>     var body: some Scene {
+>         WindowGroup {
+>             ContentView()
+>                 .environment(modelData)             // line 2: add this
+>         }
+>     }
+> }
+> ```
+>
+> Your struct name may differ from `EP328`. Leave your own name and add only the two marked lines (three lines counting the blank one). The finished code is tag `ep4-final-runs`. The screenshots in this tutorial were taken with these lines added. See [Known issues](../README.md#known-issues).
 
 ### Step 9: Add the favorite button
 
