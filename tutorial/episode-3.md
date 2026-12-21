@@ -1,6 +1,6 @@
 # Episode 3: Categories and the home screen
 
-You group playlists by mood and build a Featured home screen with rows of playlists. Episode 3 starts from the end of Episode 2 (`git checkout ep2-step26`).
+You group playlists by mood and build a Featured home screen with rows of playlists. Episode 3 starts from the end of Episode 2 (`git checkout ep2-step26-runs`).
 
 > **Reminder:** if the app crashes at launch, add the three lines from [Episode 2, Step 8 (Fix: the video skips this)](episode-2.md#step-8-add-the-missing-modeldata-line).
 
@@ -486,12 +486,12 @@ Change **Views/ContentView.swift**. Lines that start with `-` come out. Lines th
  }
 ```
 
-Checkpoint: `git checkout ep3-step28`
+Checkpoint: `git checkout ep3-step28-runs`
 
 ![The Featured screen with category rows](images/ep3-step28.png)
 
-Checkpoint, end of Episode 3: `git checkout ep3-step28`
+Checkpoint, end of Episode 3: `git checkout ep3-step28-runs`
 
-Remember the launch crash from Episode 2. Add the three lines to `MusicApp.swift` or check out `ep4-final-runs` to see the screen above.
+The `-runs` tags include the launch fix from Episode 2 step 8. If you are typing along, add those lines yourself.
 
 Next: [Episode 4](episode-4.md).

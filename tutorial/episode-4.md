@@ -12,7 +12,7 @@ Episode 4 is the polish episode. Most of the code is already in place. The check
 
 ### Step 1: Start from the end of Episode 3
 
-Run `git checkout ep3-step28`. The two checkpoints `ep4-step05` (folder name BUG1) and `ep4-step06` (folder name BUG2) hold the same code as this one. Only project metadata differs. I found no bug in these files, so the on-camera bug may be in a step that is not in the folders. This is a question for Caeley.
+Run `git checkout ep3-step28-runs`. The two checkpoints `ep4-step05-runs` (folder name BUG1) and `ep4-step06-runs` (folder name BUG2) hold the same code as this one. Only project metadata differs. I found no bug in these files, so the on-camera bug may be in a step that is not in the folders. This is a question for Caeley.
 
 ### Step 2: Final app
 
@@ -29,13 +29,13 @@ Change **Views/CategoryRow.swift**. Lines that start with `-` come out. Lines th
      var categoryName: String
 ```
 
-Checkpoint: `git checkout ep4-final`
+Checkpoint: `git checkout ep4-final-runs`
 
-Checkpoint, end of Episode 4: `git checkout ep4-final`
+Checkpoint, end of Episode 4: `git checkout ep4-final-runs`
 
 ### Step 3: Make the app launch
 
-`ep4-final` crashes at launch, like the checkpoints since Episode 2 step 8. Check out `ep4-final-runs` to get the three-line fix, or add the code from Episode 2 step 8 yourself.
+The original `ep4-final` closes at launch, like the checkpoints since Episode 2 step 8. The `-runs` tags above already have the three-line fix. If you are typing along, add the code from Episode 2 step 8 yourself.
 
 ![The finished Featured screen](images/ep4-final.png)
 
