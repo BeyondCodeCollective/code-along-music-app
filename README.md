@@ -76,6 +76,8 @@ The tutorial has numbered steps, the exact code, and Simulator screenshots.
 - [Episode 3](tutorial/episode-3.md)
 - [Episode 4](tutorial/episode-4.md)
 
+Prefer one file to print or read offline? [Download the full tutorial as a PDF](tutorial/code-along-tutorial.pdf) (episodes 1 to 4, 54 pages).
+
 ## Known issues
 
 - **The app crashes at launch from `ep2-step23` on.** The video skips three lines in `MusicApp.swift`, so the app never creates `ModelData`. The crash says `No Observable object of type ModelData found`. Xcode Previews still work.
