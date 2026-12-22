@@ -1,0 +1,63 @@
+name: Checkpoints build and launch
+
+# Builds each checkpoint for the iOS Simulator, launches the app and checks it
+# is still running after a few seconds. The tag list is also the list the README
+# marks "Yes".
+on:
+  push:
+    tags: ['ep*']
+  pull_request:
+    paths: ['.github/**']
+  workflow_dispatch:
+    inputs:
+      tags:
+        description: 'Space-separated tags to check (empty = all)'
+        required: false
+        default: ''
+
+env:
+  ALL_TAGS: >-
+    ep1-step16 ep1-step19 ep2-step07 ep2-step09 ep2-step11 ep2-step13 ep2-step15 ep2-step19
+    ep2-step23-runs ep2-step26-runs ep3-step28-runs ep4-step05-runs ep4-step06-runs ep4-final-runs
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      tags: ${{ steps.p.outputs.tags }}
+    steps:
+      - id: p
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then
+            LIST="${{ github.ref_name }}"
+          elif [ -n "${{ inputs.tags }}" ]; then
+            LIST="${{ inputs.tags }}"
+          else
+            LIST="$ALL_TAGS"
+          fi
+          echo "tags=$(echo $LIST | tr ' ' '\n' | python3 -c 'import json,sys; print(json.dumps([l.strip() for l in sys.stdin if l.strip()]))')" >> "$GITHUB_OUTPUT"
+
+  check:
+    needs: plan
+    runs-on: macos-26
+    strategy:
+      fail-fast: false
+      matrix:
+        tag: ${{ fromJSON(needs.plan.outputs.tags) }}
+    name: ${{ matrix.tag }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: ci
+      - uses: actions/checkout@v4
+        with:
+          ref: refs/tags/${{ matrix.tag }}
+          path: app
+      - name: Build, launch, check it stays running
+        run: ci/.github/scripts/launch-check.sh app build
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: launch-${{ matrix.tag }}
+          path: build/launch.png
+          if-no-files-found: ignore

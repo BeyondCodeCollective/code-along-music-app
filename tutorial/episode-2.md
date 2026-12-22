@@ -521,7 +521,7 @@ Change **Views/PlaylistList.swift**. Lines that start with `-` come out. Lines t
      @State private var showFavoritesOnly = false
 ```
 
-Checkpoint: `git checkout ep2-step23`
+Checkpoint: `git checkout ep2-step23-runs`
 
 ![The Playlists screen with yellow stars and a Show Favorites button](images/ep2-step23.png)
 
@@ -545,7 +545,7 @@ Checkpoint: `git checkout ep2-step23`
 > }
 > ```
 >
-> Your struct name may differ from `EP328`. Leave your own name and add only the two marked lines (three lines counting the blank one). The finished code is tag `ep4-final-runs`. The screenshots in this tutorial were taken with these lines added. See [Known issues](../README.md#known-issues).
+> Your struct name may differ from `EP328`. In Episode 2 your struct is called `EP1Only`. Leave your own name and add only the two marked lines. If you check out a `-runs` tag, the lines are already there. The screenshots in this tutorial were taken with these lines added. See [Known issues](../README.md#known-issues).
 
 ### Step 9: Add the favorite button
 
@@ -592,10 +592,10 @@ Change **Views/PlaylistDetail.swift**. Lines that start with `-` come out. Lines
                      
 ```
 
-Checkpoint: `git checkout ep2-step26`
+Checkpoint: `git checkout ep2-step26-runs`
 
 ![The Playlists screen with favorite stars](images/ep2-step26.png)
 
-Checkpoint, end of Episode 2: `git checkout ep2-step26`
+Checkpoint, end of Episode 2: `git checkout ep2-step26-runs`
 
 Next: [Episode 3](episode-3.md).
