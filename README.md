@@ -77,6 +77,8 @@ The tutorial has numbered steps, the exact code, and Simulator screenshots.
 - [Episode 3](tutorial/episode-3.md)
 - [Episode 4](tutorial/episode-4.md)
 
+Prefer one file to print or read offline? [Download the full tutorial as a PDF](tutorial/code-along-tutorial.pdf) (episodes 1 to 4, 54 pages).
+
 ## Known issues
 
 - **The videos skip three lines in `MusicApp.swift`.** Without them the app closes at launch with `No Observable object of type ModelData found`, from Episode 2 step 23 on. Xcode Previews still work. The `-runs` tags already have the lines. If you are typing along, add them yourself in `MusicApp/MusicApp/MusicApp.swift`: the `@State` line inside the struct above `var body`, and `.environment(modelData)` under `ContentView()`:
