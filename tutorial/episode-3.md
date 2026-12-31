@@ -486,6 +486,18 @@ Change **Views/ContentView.swift**. Lines that start with `-` come out. Lines th
  }
 ```
 
+> ### Add the permission line before you run
+>
+> **Without this line the app closes when you open a playlist.** iOS only lets an app ask for Apple Music if the app says why.
+>
+> In Xcode, click the project name, choose the **MusicApp** target and open the **Info** tab. Under **Custom iOS Target Properties**, hover over any row and click **+**. Pick **Privacy - Media Library Usage Description** and type this as the value:
+>
+> ```text
+> This app needs access to Apple Music so it can show the songs from your library.
+> ```
+>
+> If you check out a `-runs` tag, the line is already there.
+
 Checkpoint: `git checkout ep3-step28-runs`
 
 ![The Featured screen with category rows](images/ep3-step28.png)
